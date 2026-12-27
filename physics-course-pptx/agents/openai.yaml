@@ -1,0 +1,4 @@
+interface:
+  display_name: "Physics Course PowerPoint"
+  short_description: "Editable physics course and teaching lab slides"
+  default_prompt: "Use $physics-course-pptx to build an editable physics course deck with native equations and a checked preview."

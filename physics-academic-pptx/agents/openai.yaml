@@ -1,0 +1,7 @@
+interface:
+  display_name: "Physics Academic PPTX"
+  short_description: "白底学术物理汇报 PPT 制作与质检工作流（文献精读 7 模块 / 组会科研进展）"
+  default_prompt: "用 $physics-academic-pptx 按白底极简学术风格制作一份可编辑 PPTX，先与我确认图片素材，再校验文案与排版。"
+
+policy:
+  allow_implicit_invocation: true

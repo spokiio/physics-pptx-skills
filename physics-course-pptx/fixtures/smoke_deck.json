@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "theme": "white_blue",
+  "mode": "concept_bridge",
+  "header_style": "rule",
+  "allow_image_gen": false,
+  "asset_intake_confirmed": false,
+  "meta": {
+    "course": "热学课程讨论"
+  },
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "从热交换到能量守恒",
+      "subtitle": "用同一套记账方法读懂循环过程与自然冷却",
+      "notes": "先请听众选定系统边界，再用吸热和对外做功的方向定义符号。",
+      "badge": "热学",
+      "highlights": [
+        {
+          "label": "系统边界",
+          "detail": "区分热量、功和内能变化。"
+        },
+        {
+          "label": "循环过程",
+          "detail": "追踪工质一周的热量与功。"
+        },
+        {
+          "label": "冷却测量",
+          "detail": "用温差序列估计时间常数。"
+        }
+      ]
+    },
+    {
+      "layout": "outline",
+      "title": "提纲",
+      "items": [
+        {
+          "label": "确定系统边界",
+          "detail": "用符号约定区分热量、功与内能变化"
+        },
+        {
+          "label": "读出一个热机循环",
+          "detail": "沿四个过程追踪热量交换，检查一周后的能量账"
+        },
+        {
+          "label": "用温度记录检验冷却模型",
+          "detail": "从温差的时间曲线估计冷却时间常数"
+        }
+      ]
+    },
+    {
+      "layout": "section_divider",
+      "number": 1,
+      "title": "系统边界与能量交换",
+      "subtitle": "先确定哪些物质属于系统，再判断能量跨越边界的方向。"
+    },
+    {
+      "layout": "canvas",
+      "title": "热量与功描述跨边界的能量传递",
+      "section_tag": "能量收支",
+      "elements": [
+        {
+          "type": "card",
+          "x": 0.65,
+          "y": 1.52,
+          "w": 5.25,
+          "h": 2.02,
+          "title": "固定系统与符号约定",
+          "body": "取容器中的气体为系统。热量流入取正，系统对外做功取正。",
+          "title_size_pt": 17,
+          "body_size_pt": 15,
+          "variant": "top_rule",
+          "kicker": "符号约定"
+        },
+        {
+          "type": "equation_card",
+          "x": 0.65,
+          "y": 3.75,
+          "w": 5.25,
+          "h": 2.78,
+          "title": "热力学第一定律",
+          "latex": "\\Delta U = Q - W",
+          "size_pt": 23,
+          "symbols": [
+            "U 为内能",
+            "Q 为吸收的热量",
+            "W 为对外做的功"
+          ],
+          "condition": "封闭系统，宏观动能和势能变化可忽略。",
+          "tone": "accent_tint"
+        },
+        {
+          "type": "badge",
+          "x": 6.31,
+          "y": 1.67,
+          "w": 1.18,
+          "h": 0.36,
+          "text": "待补素材"
+        },
+        {
+          "type": "placeholder",
+          "x": 6.31,
+          "y": 2.21,
+          "w": 6.39,
+          "h": 4.32,
+          "label": "活塞与热源示意图",
+          "hint": "标出气体边界、热流和活塞移动方向",
+          "citation": "来源：课堂自绘图位置。",
+          "legend_note": "实线表示容器壁，箭头表示能量传递方向。"
+        },
+        {
+          "type": "section_header",
+          "x": 6.31,
+          "y": 1.17,
+          "w": 6.39,
+          "text": "容器与热源"
+        }
+      ]
+    },
+    {
+      "layout": "canvas",
+      "title": "工质走完一周，内能回到初值",
+      "section_tag": "可逆热机循环",
+      "elements": [
+        {
+          "type": "cycle_diagram",
+          "x": 0.64,
+          "y": 1.13,
+          "w": 8.06,
+          "h": 5.64,
+          "direction": "cw",
+          "boundary_label": "一个可逆循环",
+          "center_label": "循环工质",
+          "center_sublabel": "内能变化为零",
+          "nodes": [
+            {
+              "label": "等温膨胀",
+              "detail": "从热源吸热",
+              "role": "accent"
+            },
+            {
+              "label": "绝热膨胀",
+              "detail": "工质降温"
+            },
+            {
+              "label": "等温压缩",
+              "detail": "向冷源放热",
+              "role": "alert"
+            },
+            {
+              "label": "绝热压缩",
+              "detail": "工质升温"
+            }
+          ],
+          "edges": [
+            "开始降温",
+            "到达冷端",
+            "开始升温",
+            "回到热端"
+          ],
+          "citation": "来源：按两热源可逆循环自绘。",
+          "legend_note": "箭头表示过程次序。冷、热端分别对应两段等温过程。"
+        },
+        {
+          "type": "table",
+          "x": 8.98,
+          "y": 2.44,
+          "w": 3.68,
+          "h": 2.62,
+          "headers": [
+            "能量项",
+            "一周结果"
+          ],
+          "rows": [
+            [
+              "内能变化",
+              "零"
+            ],
+            [
+              "净吸热",
+              "正"
+            ],
+            [
+              "净对外功",
+              "等于净吸热"
+            ]
+          ],
+          "col_widths": [
+            1,
+            1.2
+          ],
+          "size_pt": 14,
+          "tinted_header": true
+        }
+      ]
+    },
+    {
+      "layout": "canvas",
+      "title": "温度记录可以检验冷却模型",
+      "section_tag": "课堂实验",
+      "elements": [
+        {
+          "type": "step_flow",
+          "x": 0.65,
+          "y": 1.24,
+          "w": 12.01,
+          "h": 2.1,
+          "steps": [
+            {
+              "title": "设定初始条件",
+              "detail": "固定容器位置，测量水温和室温。"
+            },
+            {
+              "title": "采集温度序列",
+              "detail": "等间隔读数，探头保持同一深度。",
+              "record": "记录时间与水温"
+            },
+            {
+              "title": "检验指数衰减",
+              "detail": "检查对数温差随时间是否近似线性。"
+            }
+          ]
+        },
+        {
+          "type": "section_header",
+          "x": 0.65,
+          "y": 3.6,
+          "w": 6.4,
+          "text": "拟合前的检查"
+        },
+        {
+          "type": "numbered_list",
+          "x": 0.65,
+          "y": 4.11,
+          "w": 6.4,
+          "h": 1.66,
+          "items": [
+            {
+              "title": "检查环境温度",
+              "detail": "室温在测量期间近似恒定。"
+            },
+            {
+              "title": "选取拟合区间",
+              "detail": "仅使用正温差记录。"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 7.38,
+          "y": 3.6,
+          "w": 5.28,
+          "h": 2.07,
+          "title": "斜率与时间常数",
+          "body": "对数温差随时间近似线性时，负斜率的倒数给出冷却时间常数。",
+          "accent": "top"
+        },
+        {
+          "type": "card",
+          "x": 0.65,
+          "y": 5.95,
+          "w": 12.01,
+          "h": 0.98,
+          "variant": "callout",
+          "tone": "teal_tint",
+          "accent_color": "teal",
+          "kicker": "判据",
+          "title": "曲线弯曲时，检查室温漂移。"
+        }
+      ],
+      "notes": "用正温差作图。环境温度近似恒定，且水体可用单一温度描述时，再解释拟合斜率。"
+    },
+    {
+      "layout": "closing",
+      "title": "结论",
+      "takeaway": "能量守恒给出收支关系。过程能否建模，还取决于边界、能量通道与测量条件。",
+      "references": [
+        "课程复习范围：热力学第一定律、两热源可逆循环、指数冷却模型。"
+      ]
+    }
+  ]
+}
